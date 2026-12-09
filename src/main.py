@@ -1,1 +1,1 @@
-# i will write code here
+# runs the capture loop and prints status messages
