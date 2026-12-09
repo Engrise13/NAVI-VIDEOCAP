@@ -12,3 +12,5 @@ a planned CLI tool for continuous video recording from a Linux V4L2 device such 
 
 - [`src/main.py`](src/main.py) will run the capture loop and print status messages.
 - [`src/logic.py`](src/logic.py) will handle recording and file output.
+
+[MIT license](LICENSE)
