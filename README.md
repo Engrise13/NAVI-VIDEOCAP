@@ -1,5 +1,12 @@
 # NAVI VIDEOCAP
 
+<p align="left">
+  <img src="https://img.shields.io/badge/Linux-V4L2-2D3748?style=flat-square&amp;logo=linux&amp;logoColor=white" alt="Linux V4L2" />
+  <img src="https://img.shields.io/badge/FFmpeg-MKV-007808?style=flat-square&amp;logo=ffmpeg&amp;logoColor=white" alt="FFmpeg and MKV" />
+  <img src="https://img.shields.io/badge/Status-Planned-6D28D9?style=flat-square" alt="planned" />
+  <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="MIT license" />
+</p>
+
 a planned CLI tool for continuous video recording from a Linux V4L2 device such as `/dev/video0`.
 
 ## planned behavior
