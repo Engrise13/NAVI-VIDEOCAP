@@ -9,6 +9,12 @@
 
 a planned CLI tool for continuous video recording from a Linux V4L2 device such as `/dev/video0`.
 
+## motivation
+
+older camcorders with a wired video output can still provide a live signal when tapes are unavailable. NAVI VIDEOCAP is intended to save that signal to files through a compatible Linux capture device.
+
+a future goal is to share recordings with other devices over Wi-Fi.
+
 ## planned behavior
 
 - wait for a video stream and save it to an `.mkv` file with FFmpeg.
