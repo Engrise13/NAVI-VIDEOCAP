@@ -1,1 +1,1 @@
-# records each video connection to a separate file with FFmpeg
+# records each video connection to a separate file with ffmpeg
